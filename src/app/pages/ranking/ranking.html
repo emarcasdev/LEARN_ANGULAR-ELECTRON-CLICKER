@@ -1,0 +1,27 @@
+<div class="container">
+  <div class="card">
+    <div class="header">
+      <h2>TOP 10 - Puntuaciones</h2>
+      <button class="btn-exit" routerLink="/">Volver al inicio</button>
+    </div>
+
+    @if (scores.length > 0) {
+    <ul class="scores">
+      @for (score of scores; track $index) {
+        <li class="score-item">
+          <div class="data">
+            <div class="position">{{$index + 1}}º</div>
+            <div class="name">{{ score.name }}</div>
+          </div>
+          <div class="points">{{ score.clics }} clics</div>
+        </li>
+      }
+    </ul>
+  } @else {
+    <div class="empty">
+      <p class="empty-title">Todavía no hay puntuaciones</p>
+      <p class="empty-subtitle">¡Juega una partida para salir en el ranking!</p>
+    </div>
+  }
+  </div>
+</div>

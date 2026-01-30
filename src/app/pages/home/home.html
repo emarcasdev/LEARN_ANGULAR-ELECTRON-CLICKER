@@ -1,0 +1,32 @@
+<div class="container">
+  <h2 class="title">Angular + Electron Clicker</h2>
+  <img src="/images/clicker-item.png" class="logo-clicker" alt="Clicker logo" />
+
+  <button class="btn game" (click)="show()">Jugar</button>
+  <button class="btn ranking" routerLink="/ranking">Ver puntuaciones</button>
+
+  @if (showModal) {
+    <app-modal title="Nombre del jugador">
+      <input class="input-name" 
+        type="text" 
+        required
+        maxlength="10" 
+        minlength="1" 
+        [(ngModel)]="name"
+        #nameModel="ngModel" 
+        pattern="^[A-Za-zÁÉÍÓÚÜÑáéíóúüñ ]+$" 
+        autocomplete="off">
+
+      @if (submitted && nameModel.invalid) {
+        <div class="error-message">
+          "El nombre debe tener entre 1 y 10 caracteres y solo puede contener letras."
+        </div>
+      }
+
+      <div class="container-buttons">
+        <button class="btn play" (click)="startGame(nameModel)">Jugar</button>
+        <button class="btn cancel" (click)="cancel()">Cancelar</button>
+      </div>
+    </app-modal>
+  }
+</div>

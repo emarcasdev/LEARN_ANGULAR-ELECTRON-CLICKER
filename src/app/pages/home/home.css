@@ -1,0 +1,79 @@
+.title {
+  font-size: 36px;
+  margin-bottom: 34px;
+}
+
+.logo-clicker {
+  width: 250px;
+  height: 250px;
+  margin-bottom: 34px;
+}
+
+.btn {
+  width: 275px;
+  padding: 18px 25px;
+  margin: 10px;
+  border-radius: 8px;
+  font-size: 15px;
+  border: 2px solid #000000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn.game {
+  background-color: #ffcc00;
+}
+
+.btn.game:hover {
+  background-color: #ffdd33;
+}
+
+.btn.ranking,
+.btn.play {
+  background-color: #62caf3;
+}
+
+.btn.ranking:hover,
+.btn.play:hover {
+  background-color: #a5d3fd;
+}
+
+.btn.cancel {
+  background-color: #fd3c3c;
+}
+
+.btn.cancel:hover {
+  background-color: #ff6b6b;
+}
+
+.input-name {
+  width: 100%;
+  background-color: #e2e2e2;
+  color: #000000;
+  font-weight: bold;
+  padding: 15px 25px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 2px solid #000000;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.input-name:focus {
+  outline: none;
+}
+
+.container-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+  padding: 0;
+}
+
+.error-message {
+  margin: 0 0 12px 0;
+  font-weight: bold;
+  color: #ffb4b4;
+  font-size: 15px;
+}
